@@ -1,0 +1,51 @@
+/* Background untuk role page */
+.role-bg {
+    background: url('kelam.jpg') center/cover no-repeat fixed;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Overlay blur putih */
+.role-bg .overlay {
+    backdrop-filter: blur(6px);
+    background-color: rgba(255, 255, 255, 0.7);
+    min-height: 100vh;
+    padding: 50px;
+}
+
+/* Tajuk halaman */
+.page-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #1b5e3c;
+    font-weight: bold;
+}
+
+/* Kad hijau seragam */
+.green-card {
+    background: linear-gradient(135deg, #dcedc8, #ffffff);
+    border: 2px solid #81c784;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.green-card:hover {
+    transform: scale(1.03);
+}
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.role-img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
